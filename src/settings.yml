@@ -34,7 +34,7 @@ oauth_fixed_expiry_ms: ''
 custom_fields:
 - keyname: platforms
   field_type: select
-  name: Platforms (optional)
+  name: Platforms
   description: See games for the selected platforms you play on. Leave blank to include all platforms.
   help_text: Choose one or more platforms. Hold <kbd>Ctrl</kbd> on Windows or <kbd>Command</kbd> on Mac while clicking to add or remove individual choices. Games available on any of your selected platforms are included.
   optional: true
